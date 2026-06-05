@@ -1,0 +1,32 @@
+[package]
+name = "banking-stage-timing-harness"
+version = { workspace = true }
+authors = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+publish = false
+
+[features]
+tokio-console = ["dep:console-subscriber"]
+
+[dependencies]
+agave-banking-stage-ingress-types = { workspace = true }
+agave-logger                       = { workspace = true }
+crossbeam-channel                  = { workspace = true }
+log                                = { workspace = true }
+solana-core                        = { workspace = true, features = ["dev-context-only-utils"] }
+solana-entry                       = { workspace = true, features = ["dev-context-only-utils"] }
+solana-hash                        = { workspace = true }
+solana-keypair                     = { workspace = true }
+solana-ledger                      = { workspace = true, features = ["dev-context-only-utils"] }
+solana-perf                        = { workspace = true, features = ["dev-context-only-utils"] }
+solana-poh                         = { workspace = true, features = ["dev-context-only-utils"] }
+solana-pubkey                      = { workspace = true }
+solana-runtime                     = { workspace = true, features = ["dev-context-only-utils"] }
+solana-signer                      = { workspace = true }
+solana-system-transaction          = { workspace = true }
+tempfile                           = { workspace = true }
+tokio                              = { workspace = true, features = ["full"] }
+
+console-subscriber = { version = "0.4", optional = true }

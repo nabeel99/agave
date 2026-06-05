@@ -6,6 +6,7 @@ members = [
     "accounts-db",
     "accounts-db/store-histogram",
     "banking-stage-ingress-types",
+    "banking-stage-timing-harness",
     "banks-client",
     "banks-interface",
     "banks-server",

@@ -8,5 +8,9 @@ rustflags = ["-Clinker-plugin-lto=no"]
 [target.x86_64-apple-darwin]
 rustflags = ["-Clinker-plugin-lto=no"]
 
+[env]
+CC = "/usr/bin/clang"
+CXX = "/usr/bin/clang++"
+
 [alias]
 xtask = "run --manifest-path ci/xtask/Cargo.toml --bin xtask --"
