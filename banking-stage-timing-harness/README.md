@@ -207,12 +207,3 @@ runtime. Attach `tokio-console` to see per-task wakeup latency on the
 `BankingMgr` reactor thread. Note: `spawn_blocking` workers (`solCoWorker00`…)
 run outside the async runtime and will not appear; use `perf` or `dtrace` for
 those.
-
----
-
-## Relationship to the paper
-
-- §3.5 Table 10 — source of `VOTOR_BLOCK_BUDGET` (400 ms) and `VOTOR_TIMEOUT` (1200 ms)
-- §3.7 Figure 13 — source of `VOTOR_FAST_FINAL_TARGET` (150 ms median finalization)
-- §3.7 explicitly excludes block execution time from simulated latencies, which
-  is the justification for treating `Δ_block` as the banking-stage budget
